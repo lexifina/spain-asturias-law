@@ -1,16 +1,12 @@
 {
- "generated": "2026-12-02T06:32:07Z",
+ "generated": "2026-12-03T06:33:05Z",
  "latest": {
   "boe-autonomico|spain/asturias/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [
-     "BOE-A-2001-10676: 1 of 152 blocks of the page not found here; 225 of 141113 letters here not on the page as such",
-     "BOE-A-2001-22767: 0 of 23 blocks of the page not found here; 9229 of 26978 letters here not on the page as such",
-     "BOE-A-2001-22768: 0 of 44 blocks of the page not found here; 10458 of 37238 letters here not on the page as such"
-    ],
-    "match_neither": 3,
-    "match_new": 2,
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 5,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
     "sampled": 5,
@@ -30,19 +26,14 @@
     "repo": 143,
     "source_in_scope": 143
    },
-   "check_id": "es-boe-autonomico-20261202T061725Z",
+   "check_id": "es-boe-autonomico-20261203T061818Z",
    "commits": null,
    "corpus": "spain/asturias/acts",
    "error": null,
-   "finished": "2026-12-02T06:17:52Z",
-   "flags": [
-    {
-     "detail": "3 of 5 read again by a second route disagree",
-     "flag": "audit-disagrees"
-    }
-   ],
+   "finished": "2026-12-03T06:18:45Z",
+   "flags": [],
    "gap": 0,
-   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 05:26 UTC for the 20 Spanish corpora (check es-boe-estatal-20261202T052654Z); this repository's data run to 2026-11-06",
+   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 05:28 UTC for the 20 Spanish corpora (check es-boe-estatal-20261203T052858Z); this repository's data run to 2026-11-06",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -57,9 +48,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-01T12:45:26Z",
+   "snapshot": "2026-12-02T11:34:27Z",
    "source": "boe-autonomico",
-   "started": "2026-12-02T06:17:25Z",
+   "started": "2026-12-03T06:18:18Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
