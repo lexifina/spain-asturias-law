@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T06:34:16Z",
+ "generated": "2026-12-08T06:40:05Z",
  "latest": {
   "boe-autonomico|spain/asturias/acts": {
    "attempt": 1,
    "audit": {
     "examples": [
-     "BOE-A-2007-13686: 1 of 64 blocks of the page not found here; 235 of 40888 letters here not on the page as such"
+     "BOE-A-2007-98: 0 of 82 blocks of the page not found here; 7175 of 55347 letters here not on the page as such"
     ],
     "match_neither": 1,
     "match_new": 4,
@@ -28,11 +28,11 @@
     "repo": 143,
     "source_in_scope": 143
    },
-   "check_id": "es-boe-autonomico-20261207T061933Z",
+   "check_id": "es-boe-autonomico-20261208T062514Z",
    "commits": null,
    "corpus": "spain/asturias/acts",
    "error": null,
-   "finished": "2026-12-07T06:20:02Z",
+   "finished": "2026-12-08T06:25:41Z",
    "flags": [
     {
      "detail": "1 of 5 read again by a second route disagree",
@@ -40,7 +40,7 @@
     }
    ],
    "gap": 0,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:30 UTC for the 20 Spanish corpora (check es-boe-estatal-20261207T053004Z); this repository's data run to 2026-11-06",
+   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:31 UTC for the 20 Spanish corpora (check es-boe-estatal-20261208T053100Z); this repository's data run to 2026-11-06",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -57,7 +57,7 @@
    },
    "snapshot": "2026-12-05T06:15:30Z",
    "source": "boe-autonomico",
-   "started": "2026-12-07T06:19:33Z",
+   "started": "2026-12-08T06:25:14Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
